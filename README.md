@@ -96,7 +96,7 @@ Final model (shrink) evaluated on train_C for distance measurement (34 frames, 8
 | Time to first detection (s) | 0.0 | 2.0 |
 | mAP@0.5 | 0.581 | 0.800 |
 
-At 200–400 m the detection rate drops significantly, while precision stays high and false alarms drop. This means a lower confidence threshold for far vehicles, chosen on training data, would capture more of them without losing much precision. mAP@0.5 does not depend on the threshold, since it is computed from all predictions. It is higher at 200–400 m because, before any cutoff, the model's boxes cover more far vehicles (86% vs 62%) and its false far boxes score lower than the correct ones. The low far detection rate therefore comes from the threshold being too strict.
+At 200–400 m the detection rate drops significantly, while precision stays high and false alarms drop. This means a lower confidence threshold for far vehicles, chosen on training data, would capture more of them without losing much precision.
 
 ## 6. What next
 
