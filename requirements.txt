@@ -1,0 +1,8 @@
+# YOLO26n baseline train/eval
+# Colab: pip install -q -r requirements.txt (CUDA torch already present)
+# Local Mac: prefer Python 3.11/3.12 + torch with MPS, then:
+ultralytics>=8.4.0
+torch>=2.1.0
+opencv-python-headless>=4.8.0
+PyYAML>=6.0
+torch-pruning>=1.5  # only for code/train/shrink_baseline.py prune

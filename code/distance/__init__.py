@@ -1,0 +1,48 @@
+"""Distance estimation from vehicle boxes (reporting / eval banding only)."""
+
+from .boxes import YoloBox, load_yolo_boxes
+from .estimate import (
+    DEFAULT_BAND_WIDTH_M,
+    DEFAULT_FOV_DIAG_DEG,
+    DEFAULT_FOV_H_DEG,
+    DEFAULT_MAX_BAND_M,
+    DEFAULT_W_CAR_M,
+    DEFAULT_L_CAR_M,
+    DEFAULT_D_CAR_M,
+    BOX_SIZE_RULE,
+    DistanceResult,
+    band_for_distance,
+    box_diag_px,
+    car_diagonal_m,
+    coarse_band_for_distance,
+    distance_meters,
+    estimate_box_distance,
+    estimate_distance,
+    focal_length_px,
+    image_diag_px,
+    iter_distance_bands,
+)
+
+__all__ = [
+    "DEFAULT_FOV_DIAG_DEG",
+    "DEFAULT_FOV_H_DEG",
+    "DEFAULT_W_CAR_M",
+    "DEFAULT_L_CAR_M",
+    "DEFAULT_D_CAR_M",
+    "DEFAULT_BAND_WIDTH_M",
+    "DEFAULT_MAX_BAND_M",
+    "BOX_SIZE_RULE",
+    "YoloBox",
+    "DistanceResult",
+    "load_yolo_boxes",
+    "image_diag_px",
+    "focal_length_px",
+    "car_diagonal_m",
+    "box_diag_px",
+    "distance_meters",
+    "band_for_distance",
+    "coarse_band_for_distance",
+    "iter_distance_bands",
+    "estimate_distance",
+    "estimate_box_distance",
+]
